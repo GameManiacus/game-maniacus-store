@@ -414,6 +414,29 @@
         "format": "file",
         "executable": ""
       }
+    },
+    {
+      "id": "ball-adventure",
+      "title": "Ball Adventure",
+      "version": "1.0.0",
+      "type": "godot",
+      "platform": "Linux",
+      "description": "Roll through obstacle courses, collect coins and keys, and reach the finish",
+      "category": "ARCADE",
+      "players": 1,
+      "priceType": "free",
+      "priceLabel": "FREE",
+      "purchaseUrl": "",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/ball_adventure_icon.png",
+        "sha256": "d4d81fdc3594ee20bc85bfcb428362b77d232abff3e4ef0ba2ca1ee6f9f58ec1"
+      },
+      "artifact": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/arcade-game-store.firebasestorage.app/o/arcade-games%2Fball-adventure-linux-x86_64-v1.0.0.tar.gz?alt=media&token=2083c480-7d1f-411a-9016-622d9406d060",
+        "sha256": "05e0af0ee6f0140d246f895afa04037653bbc747b062eb7c65ff22834dd8fcad",
+        "format": "tar.gz",
+        "executable": "with BallAdventure.x86_64"
+      }
     }
   ]
 }
