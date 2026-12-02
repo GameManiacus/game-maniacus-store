@@ -418,7 +418,7 @@
     {
       "id": "ball-adventure",
       "title": "Ball Adventure",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "godot",
       "platform": "Linux",
       "description": "Roll through obstacle courses, collect coins and keys, and reach the finish",
@@ -432,10 +432,10 @@
         "sha256": "d4d81fdc3594ee20bc85bfcb428362b77d232abff3e4ef0ba2ca1ee6f9f58ec1"
       },
       "artifact": {
-        "url": "https://firebasestorage.googleapis.com/v0/b/arcade-game-store.firebasestorage.app/o/arcade-games%2Fball-adventure-linux-x86_64-v1.0.0.tar.gz?alt=media&token=2083c480-7d1f-411a-9016-622d9406d060",
-        "sha256": "05e0af0ee6f0140d246f895afa04037653bbc747b062eb7c65ff22834dd8fcad",
+        "url": "https://firebasestorage.googleapis.com/v0/b/arcade-game-store.firebasestorage.app/o/arcade-games%2Fball-adventure-linux-x86_64-v1.0.1.tar.gz?alt=media&token=dd5322d3-7b21-46b4-921f-fa8ee0f8265f",
+        "sha256": "265388be0d6426c7847fb8dca55747ab1d39f00687e6c1e59703eb827c2ca0d7",
         "format": "tar.gz",
-        "executable": "with BallAdventure.x86_64"
+        "executable": "BallAdventure.x86_64"
       }
     }
   ]
