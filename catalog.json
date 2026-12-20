@@ -16,7 +16,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/eightman_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/eightman_icon.jpg",
         "sha256": "3369b3188643df63631263fe9b4f4de8ca82e65240c8580da3719a4d2b8b2ae8"
       },
       "artifact": {
@@ -40,7 +40,7 @@
       "purchaseUrl": "",
       "core": "genesis_plus_gx_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/sonic_the_hedgehog_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/sonic_the_hedgehog_icon.jpg",
         "sha256": "96213dc1db61381d081eff53a10d6e13153b58cb34d491825b917e51bbfa528e"
       },
       "artifact": {
@@ -64,7 +64,7 @@
       "purchaseUrl": "",
       "core": "mupen64plus_next_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/mario_kart_24_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/mario_kart_24_icon.jpg",
         "sha256": "2d7fc506a1158768e6ee39d3808319c391991eabfa9f195d55a76dc3ccfa5189"
       },
       "artifact": {
@@ -88,7 +88,7 @@
       "purchaseUrl": "",
       "core": "mame2003_plus_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/f1_dream_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/f1_dream_icon.jpg",
         "sha256": "432c3cbf73419c327f227821f780e4b3dd7ba40d106e38905372636807ad39f4"
       },
       "artifact": {
@@ -112,7 +112,7 @@
       "purchaseUrl": "",
       "core": "snes9x_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/donkey_kong_country_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/donkey_kong_country_icon.jpg",
         "sha256": "3445ba2c5a57a008f900988bfeed43cb8347f10ed65e00a84882110f3d16380d"
       },
       "artifact": {
@@ -136,7 +136,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/galaxy_force_2_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/galaxy_force_2_icon.jpg",
         "sha256": "9be75355c23f7d13ba299ddae5f40c7e8f6c8798569919892a50fbc41e087311"
       },
       "artifact": {
@@ -160,7 +160,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/marvel_super_heroes_vs_street_fighter_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/marvel_super_heroes_vs_street_fighter_icon.jpg",
         "sha256": "9e7a3091fd2d524c509bc0a5095f36dadd6a99391697d9a97b85734001991048"
       },
       "artifact": {
@@ -184,7 +184,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/dodonpachi_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/dodonpachi_icon.jpg",
         "sha256": "a4ec1da7e5d9cad9daeaec298650302ba9ccf109484ed866594dbac7210207b3"
       },
       "artifact": {
@@ -208,7 +208,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/samurai_showdown_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/samurai_showdown_icon.jpg",
         "sha256": "7085a0b9ef675f7b0bf4a46057a7b790fb2e5cd7c7c22168861e3dcf1fd693ea"
       },
       "artifact": {
@@ -232,7 +232,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/gigawing_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/gigawing_icon.jpg",
         "sha256": "7076edd1d121fc912775a2a4edaa709a5c9a74076d82bcbe241d19be3810caaa"
       },
       "artifact": {
@@ -256,7 +256,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/pacman_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/pacman_icon.jpg",
         "sha256": "1276c5ff6ff4b54327b9f202cf8a0aaffaa34b752a87a5d538889eee5cb6e742"
       },
       "artifact": {
@@ -280,7 +280,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/strike_1942_II_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/strike_1942_II_icon.jpg",
         "sha256": "de38529e1eb4563035730a1c3dea213c31bfc63efae439e6d2c68b351157769d"
       },
       "artifact": {
@@ -304,7 +304,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/liquid_kids_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/liquid_kids_icon.jpg",
         "sha256": "1ff662141590eb3b3b64eb24343793bd35f89899993e77eb4271654263441fec"
       },
       "artifact": {
@@ -328,7 +328,7 @@
       "purchaseUrl": "",
       "core": "snes9x_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/super_mario_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/super_mario_icon.jpg",
         "sha256": "2a6556fc29f06a4bc1a9faf460cedc45d6b87d7d2566766c4acb4e046120dcbc"
       },
       "artifact": {
@@ -357,7 +357,7 @@
         "filename": "neogeo.zip"
       },
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/metal_slug_3_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/metal_slug_3_icon.jpg",
         "sha256": "eb533f08a4f19863da3132545cf49489e22fa38ea8e04a5d036d7f0a57943c9a"
       },
       "artifact": {
@@ -381,7 +381,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/metal_slug_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/metal_slug_icon.jpg",
         "sha256": "1400ae3d1757c9cb78742aecdb1566b6d8d1f1b873f26daf4945afdd9045b929"
       },
       "artifact": {
@@ -405,7 +405,7 @@
       "purchaseUrl": "",
       "core": "fbneo_libretro.so",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/contra_icon.jpg",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/contra_icon.jpg",
         "sha256": "79c4a524283e9e89bdbba50abe90a18983461a33413c35a052e08e854caa5177"
       },
       "artifact": {
@@ -428,7 +428,7 @@
       "priceLabel": "FREE",
       "purchaseUrl": "",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/ball_adventure_icon.png",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/ball_adventure_icon.png",
         "sha256": "d4d81fdc3594ee20bc85bfcb428362b77d232abff3e4ef0ba2ca1ee6f9f58ec1"
       },
       "artifact": {
@@ -451,7 +451,7 @@
       "priceLabel": "FREE",
       "purchaseUrl": "",
       "icon": {
-        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/basket_ball_icon.png",
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/basket_ball_icon.png",
         "sha256": "ce369376302b82210a14fa6c95f17ccfce65740c11c94ca679a25a213cf1e5ea"
       },
       "artifact": {
