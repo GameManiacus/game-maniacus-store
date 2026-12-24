@@ -266,7 +266,7 @@
         "executable": ""
       }
     },
-      {
+    {
       "id": "strike-1942-ii",
       "title": "Strike 1942 II",
       "version": "1.0.0",
@@ -390,7 +390,7 @@
         "format": "file",
         "executable": ""
       }
-    },    
+    },
     {
       "id": "contra-arcade",
       "title": "CONTRA",
@@ -418,7 +418,7 @@
     {
       "id": "ball-adventure",
       "title": "Ball Adventure",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "godot",
       "platform": "Linux",
       "description": "Roll through obstacle courses, collect coins and keys, and reach the finish",
@@ -432,16 +432,16 @@
         "sha256": "d4d81fdc3594ee20bc85bfcb428362b77d232abff3e4ef0ba2ca1ee6f9f58ec1"
       },
       "artifact": {
-        "url": "https://firebasestorage.googleapis.com/v0/b/arcade-game-store.firebasestorage.app/o/arcade-games%2Fball-adventure-linux-x86_64-v1.0.1.tar.gz?alt=media&token=dd5322d3-7b21-46b4-921f-fa8ee0f8265f",
-        "sha256": "265388be0d6426c7847fb8dca55747ab1d39f00687e6c1e59703eb827c2ca0d7",
+        "url": "https://drive.usercontent.google.com/download?id=1b39FoCPenX0uf77mgaj3McRFVRwjLEg9&export=download&confirm=t",
+        "sha256": "c9ec9a98894eff929d10cf5bdb0a3d31f9c9b127b5e4f4454496b41eeb80c837",
         "format": "tar.gz",
-        "executable": "BallAdventure.x86_64"
+        "executable": "ball-adventure/BallAdventure.x86_64"
       }
     },
     {
       "id": "basket-ball",
       "title": "Basket Ball",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "godot",
       "platform": "Linux",
       "description": "Shoot hoops and rack up points in this arcade basketball game",
@@ -455,10 +455,79 @@
         "sha256": "ce369376302b82210a14fa6c95f17ccfce65740c11c94ca679a25a213cf1e5ea"
       },
       "artifact": {
-        "url": "https://drive.usercontent.google.com/download?id=17rYHZbWFB-DMYrqTrHVuPd88U78TKjSt&export=download&confirm=t",
-        "sha256": "c098605845016b3096f1f2d3460215ee50a39de3e51aa570360fb03c7ab97709",
+        "url": "https://drive.usercontent.google.com/download?id=1GLNvWo3Dv8BuWRbacHsufXKPRWJBTy6S&export=download&confirm=t",
+        "sha256": "4c192526f3ba341702dbe636f8b0d98936c5add6cfdb044dc6b9a1e496ad3bdb",
         "format": "tar.gz",
         "executable": "basket-ball/basket_ball.x86_64"
+      }
+    },
+    {
+      "id": "apex-circuit",
+      "title": "Apex Circuit",
+      "version": "1.0.0",
+      "type": "godot",
+      "platform": "Linux",
+      "description": "Race rival cars, drift through the bends and boost to the finish line",
+      "category": "ARCADE",
+      "players": 1,
+      "priceType": "free",
+      "priceLabel": "FREE",
+      "purchaseUrl": "",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/apex_circuit_icon.png",
+        "sha256": "acdf440b9d337428c1885b03af8f7e00b16b3827b634f1490d731721605a75ed"
+      },
+      "artifact": {
+        "url": "https://drive.usercontent.google.com/download?id=161Z8QhzbzKnbsL_C9fJMS0xHbHtsLY4b&export=download&confirm=t",
+        "sha256": "9ac228430772da1210e4c78c06b1d2f096f8884178a8f5503333f3056702fe12",
+        "format": "tar.gz",
+        "executable": "apex-circuit/arcade_racing.x86_64"
+      }
+    },
+    {
+      "id": "maple-drop",
+      "title": "Maple Drop",
+      "version": "1.0.0",
+      "type": "godot",
+      "platform": "Linux",
+      "description": "Turn and drop wooden blocks to fill rows and beat your best score",
+      "category": "ARCADE",
+      "players": 1,
+      "priceType": "free",
+      "priceLabel": "FREE",
+      "purchaseUrl": "",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/maple_drop_icon.png",
+        "sha256": "697511a3670e50a29bb945967788da6a1c1c694781469259a5720f5e97225ecb"
+      },
+      "artifact": {
+        "url": "https://drive.usercontent.google.com/download?id=1iaEs8-ulH7eiJkF1elKrEfI9z2i7VXyO&export=download&confirm=t",
+        "sha256": "1363711f6e59291f7f3aec45db46ed8c8a84a5814ddebea362a5c855d760b5ab",
+        "format": "tar.gz",
+        "executable": "maple-drop/block_blast.x86_64"
+      }
+    },
+    {
+      "id": "fish-save",
+      "title": "Fish Save",
+      "version": "1.0.0",
+      "type": "godot",
+      "platform": "Linux",
+      "description": "Aim, pop the bubbles and set the fish free before time runs out",
+      "category": "ARCADE",
+      "players": 1,
+      "priceType": "free",
+      "priceLabel": "FREE",
+      "purchaseUrl": "",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/GameManiacus/game-maniacus-store/main/thumbnails/fish_save_icon.png",
+        "sha256": "92b2c0bbaec3b69cedab9bcc099bca00d800a08aa31d130e5d78031644aed148"
+      },
+      "artifact": {
+        "url": "https://drive.usercontent.google.com/download?id=1SEgxkbyKtbLWtGF0Yq1h_r4hwxCDMIWh&export=download&confirm=t",
+        "sha256": "272b19be30b0b0a1cf62166824188e3a2c7f526be73348beb7caf7114ab8b70e",
+        "format": "tar.gz",
+        "executable": "fish-save/fish_save.x86_64"
       }
     }
   ]
