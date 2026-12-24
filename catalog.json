@@ -464,7 +464,7 @@
     {
       "id": "apex-circuit",
       "title": "Apex Circuit",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "godot",
       "platform": "Linux",
       "description": "Race rival cars, drift through the bends and boost to the finish line",
@@ -479,7 +479,7 @@
       },
       "artifact": {
         "url": "https://drive.usercontent.google.com/download?id=161Z8QhzbzKnbsL_C9fJMS0xHbHtsLY4b&export=download&confirm=t",
-        "sha256": "9ac228430772da1210e4c78c06b1d2f096f8884178a8f5503333f3056702fe12",
+        "sha256": "d40860f23c322edf4b6bf69a5ec6d1ceed639b257bf0be3bbe648169429da784",
         "format": "tar.gz",
         "executable": "apex-circuit/arcade_racing.x86_64"
       }
