@@ -418,7 +418,7 @@
     {
       "id": "ball-adventure",
       "title": "Ball Adventure",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "godot",
       "platform": "Linux",
       "description": "Roll through obstacle courses, collect coins and keys, and reach the finish",
@@ -441,7 +441,7 @@
     {
       "id": "basket-ball",
       "title": "Basket Ball",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "godot",
       "platform": "Linux",
       "description": "Shoot hoops and rack up points in this arcade basketball game",
